@@ -1,0 +1,60 @@
+.artilheiro-row {
+  display: grid;
+  grid-template-columns: 40px 1fr auto auto;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  margin-bottom: var(--space-2);
+}
+
+.artilheiro-row--pódio {
+  border-color: var(--gold-dim);
+}
+
+.artilheiro-row__posicao {
+  font-family: var(--font-mono);
+  color: var(--gold);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.artilheiro-row__nome {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.artilheiro-row__detalhe {
+  font-size: 0.75rem;
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+  text-align: right;
+  white-space: nowrap;
+}
+
+.artilheiro-row__gols {
+  font-family: var(--font-mono);
+  font-size: 1.2rem;
+  color: var(--ink);
+  font-weight: 600;
+  min-width: 70px;
+  text-align: right;
+}
+
+.artilheiro-row__gols-label {
+  font-size: 0.65rem;
+  color: var(--ink-muted);
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+@media (max-width: 640px) {
+  .artilheiro-row {
+    grid-template-columns: 28px 1fr auto;
+  }
+  .artilheiro-row__detalhe {
+    display: none;
+  }
+}

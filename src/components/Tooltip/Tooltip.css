@@ -1,0 +1,40 @@
+.tooltip {
+  position: relative;
+  display: inline-flex;
+  border-bottom: 1px dashed var(--ink-muted);
+  cursor: help;
+}
+
+.tooltip__bubble {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: var(--bg-surface-2);
+  color: var(--ink);
+  padding: var(--space-2) var(--space-3);
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-family: var(--font-body);
+  white-space: nowrap;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+  z-index: 30;
+  border: 1px solid var(--border-subtle);
+}
+
+.tooltip__bubble::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 5px solid transparent;
+  border-top-color: var(--bg-surface-2);
+}
+
+@media (max-width: 640px) {
+  .tooltip__bubble {
+    white-space: normal;
+    width: 160px;
+  }
+}

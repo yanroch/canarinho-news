@@ -1,0 +1,57 @@
+[
+  {
+    "id": "j1",
+    "fase": "Fase de grupos",
+    "adversario": "Marrocos",
+    "data": "2026-06-13",
+    "hora": "13:00",
+    "local": "Nova York/Nova Jersey, EUA",
+    "status": "encerrado",
+    "placarBrasil": 1,
+    "placarAdversario": 1
+  },
+  {
+    "id": "j2",
+    "fase": "Fase de grupos",
+    "adversario": "Haiti",
+    "data": "2026-06-19",
+    "hora": "16:00",
+    "local": "Filadélfia, EUA",
+    "status": "encerrado",
+    "placarBrasil": 3,
+    "placarAdversario": 0
+  },
+  {
+    "id": "j3",
+    "fase": "Fase de grupos",
+    "adversario": "Escócia",
+    "data": "2026-06-24",
+    "hora": "13:00",
+    "local": "Miami, EUA",
+    "status": "encerrado",
+    "placarBrasil": 3,
+    "placarAdversario": 0
+  },
+  {
+    "id": "j4",
+    "fase": "16 avos de final",
+    "adversario": "Japão",
+    "data": "2026-06-29",
+    "hora": "16:00",
+    "local": "Houston, EUA",
+    "status": "encerrado",
+    "placarBrasil": 2,
+    "placarAdversario": 1
+  },
+  {
+    "id": "j5",
+    "fase": "Oitavas de final",
+    "adversario": "Noruega",
+    "data": "2026-07-05",
+    "hora": "17:00",
+    "local": "Toronto, Canadá",
+    "status": "agendado",
+    "placarBrasil": null,
+    "placarAdversario": null
+  }
+]

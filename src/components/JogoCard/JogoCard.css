@@ -1,0 +1,48 @@
+.jogo-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius);
+  padding: var(--space-3);
+}
+
+.jogo-card__fase {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: var(--space-2);
+  letter-spacing: 0.04em;
+}
+
+.jogo-card__confronto {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+}
+
+.jogo-card__time {
+  font-weight: 700;
+  font-size: 0.9rem;
+  flex: 1;
+}
+
+.jogo-card__time:last-child {
+  text-align: right;
+}
+
+.jogo-card__placar,
+.jogo-card__vs {
+  font-family: var(--font-mono);
+  font-size: 1.1rem;
+  color: var(--ink-muted);
+  flex-shrink: 0;
+}
+
+.jogo-card__detalhes {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: var(--ink-muted);
+}

@@ -1,0 +1,45 @@
+.jogador-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius);
+  text-align: left;
+  padding: var(--space-3);
+  color: inherit;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.jogador-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--gold-dim);
+}
+
+.jogador-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-2);
+}
+
+.jogador-card__numero {
+  font-family: var(--font-mono);
+  color: var(--gold);
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.jogador-card__nome {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: none;
+  letter-spacing: normal;
+  margin: 0 0 2px;
+}
+
+.jogador-card__meta {
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+  margin: 0;
+}

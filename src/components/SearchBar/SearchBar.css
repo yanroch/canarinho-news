@@ -1,0 +1,32 @@
+.searchbar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  background-color: var(--bg-surface-2);
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  padding: 10px 14px;
+  max-width: 360px;
+}
+
+.searchbar__icon {
+  color: var(--ink-muted);
+  flex-shrink: 0;
+}
+
+.searchbar__input {
+  background: transparent;
+  border: none;
+  color: var(--ink);
+  font-size: 0.9rem;
+  width: 100%;
+  font-family: var(--font-body);
+}
+
+.searchbar__input:focus {
+  outline: none;
+}
+
+.searchbar__input::placeholder {
+  color: var(--ink-muted);
+}

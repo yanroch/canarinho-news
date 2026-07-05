@@ -1,0 +1,33 @@
+.home__section {
+  margin-bottom: var(--space-6);
+}
+
+.home__section-title {
+  font-size: 1.3rem;
+  margin-bottom: var(--space-3);
+  color: var(--ink);
+}
+
+.home__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-3);
+}
+
+.home__grid--jogos {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+@media (max-width: 900px) {
+  .home__grid,
+  .home__grid--jogos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .home__grid,
+  .home__grid--jogos {
+    grid-template-columns: 1fr;
+  }
+}

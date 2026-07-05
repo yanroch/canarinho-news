@@ -1,0 +1,42 @@
+[
+  {
+    "id": "n1",
+    "titulo": "Com emoção, Brasil vence Japão e avança às oitavas de final",
+    "resumo": "Seleção venceu com gol marcado nos acréscimos do segundo tempo.",
+    "categoria": "Jogo",
+    "data": "2026-06-29",
+    "destaque": true,
+    "imagem": "/images/vitoria-japao.png",
+    "credito": "Foto: Rafael Ribeiro/CBF"
+  },
+  {
+    "id": "n2",
+    "titulo": "Ancelotti confirma escalação para as oitavas contra a Noruega",
+    "resumo": "Técnico mantém a base que classificou o time na fase anterior, mas novos desfalques podem aparecer.",
+    "categoria": "Escalação",
+    "data": "2026-07-01",
+    "destaque": false,
+    "imagem": "/images/ancelotti.png",
+    "credito": "Foto: Reprodução/CBFTV/YouTube"
+  },
+  {
+    "id": "n3",
+    "titulo": "Empate com Marrocos acende alerta na estreia da Seleção",
+    "resumo": "Time buscou o empate no fim, mas comissão técnica promete ajustes para os próximos jogos.",
+    "categoria": "Análise",
+    "data": "2026-06-13",
+    "destaque": false,
+    "imagem": "/images/marrocos.png",
+    "credito": "Foto: Reprodução/CazéTV/YouTube"
+  },
+  {
+    "id": "n4",
+    "titulo": "Como funciona o mata-mata da Copa do Mundo 2026",
+    "resumo": "Com 48 seleções, o formato deste ano ganhou uma nova fase e mudou o caminho até a final.",
+    "categoria": "Explicativo",
+    "data": "2026-06-10",
+    "destaque": false,
+    "imagem": "/images/copa2026-sorteio.png",
+    "credito": "Foto: Reprodução/TV Globo"
+  }
+]

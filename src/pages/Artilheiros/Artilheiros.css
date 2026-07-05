@@ -1,0 +1,46 @@
+.artilheiros__header {
+  margin-bottom: var(--space-4);
+}
+
+.artilheiros__header h1 {
+  font-size: 1.8rem;
+}
+
+.artilheiros__subtitulo {
+  color: var(--gold);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  margin: var(--space-1) 0 0;
+}
+
+.artilheiros__tabs {
+  display: flex;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.artilheiros__tab {
+  background: none;
+  border: none;
+  color: var(--ink-muted);
+  padding: var(--space-2) var(--space-3);
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.artilheiros__tab:hover {
+  color: var(--ink);
+}
+
+.artilheiros__tab--ativo {
+  color: var(--gold);
+  border-color: var(--gold);
+}
+
+.artilheiros__lista {
+  max-width: 640px;
+}

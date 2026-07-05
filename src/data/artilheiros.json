@@ -1,0 +1,148 @@
+{
+  "geral": [
+    {
+      "id": "a1",
+      "nome": "Neymar",
+      "gols": 79,
+      "jogos": 125
+    },
+    {
+      "id": "a2",
+      "nome": "Pelé",
+      "gols": 77,
+      "jogos": 91
+    },
+    {
+      "id": "a3",
+      "nome": "Ronaldo Fenômeno",
+      "gols": 62,
+      "jogos": 98
+    },
+    {
+      "id": "a4",
+      "nome": "Romário",
+      "gols": 55,
+      "jogos": 95
+    },
+    {
+      "id": "a5",
+      "nome": "Zico",
+      "gols": 48,
+      "jogos": 71
+    },
+    {
+      "id": "a6",
+      "nome": "Bebeto",
+      "gols": 39,
+      "jogos": 75
+    },
+    {
+      "id": "a7",
+      "nome": "Rivaldo",
+      "gols": 35,
+      "jogos": 74
+    },
+    {
+      "id": "a8",
+      "nome": "Jairzinho",
+      "gols": 33,
+      "jogos": 81
+    },
+    {
+      "id": "a9",
+      "nome": "Ronaldinho Gaúcho",
+      "gols": 33,
+      "jogos": 97
+    },
+    {
+      "id": "a10",
+      "nome": "Tostão",
+      "gols": 32,
+      "jogos": 54
+    }
+  ],
+  "copas": [
+    {
+      "id": "c1",
+      "nome": "Ronaldo Fenômeno",
+      "gols": 15,
+      "edicoes": "1998, 2002, 2006"
+    },
+    {
+      "id": "c2",
+      "nome": "Pelé",
+      "gols": 12,
+      "edicoes": "1958, 1962, 1966, 1970"
+    },
+    {
+      "id": "c3",
+      "nome": "Jairzinho",
+      "gols": 9,
+      "edicoes": "1966, 1970, 1974"
+    },
+    {
+      "id": "c4",
+      "nome": "Ademir de Menezes",
+      "gols": 9,
+      "edicoes": "1950"
+    },
+    {
+      "id": "c5",
+      "nome": "Vavá",
+      "gols": 9,
+      "edicoes": "1958, 1962"
+    },
+    {
+      "id": "c6",
+      "nome": "Neymar",
+      "gols": 8,
+      "edicoes": "2014, 2018, 2022"
+    },
+    {
+      "id": "c7",
+      "nome": "Rivaldo",
+      "gols": 8,
+      "edicoes": "1998, 2002"
+    },
+    {
+      "id": "c8",
+      "nome": "Leônidas da Silva",
+      "gols": 8,
+      "edicoes": "1938"
+    },
+    {
+      "id": "c9",
+      "nome": "Careca",
+      "gols": 7,
+      "edicoes": "1986, 1990"
+    },
+    {
+      "id": "c10",
+      "nome": "Bebeto",
+      "gols": 6,
+      "edicoes": "1994, 1998"
+    }
+  ],
+  "copa2026": [
+    {
+      "id": "d1",
+      "nome": "Vinicius Jr.",
+      "gols": 4
+    },
+    {
+      "id": "d2",
+      "nome": "Matheus Cunha",
+      "gols": 3
+    },
+    {
+      "id": "d3",
+      "nome": "Gabriel Martinelli",
+      "gols": 1
+    },
+    {
+      "id": "d4",
+      "nome": "Casemiro",
+      "gols": 1
+    }
+  ]
+}

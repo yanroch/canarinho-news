@@ -1,0 +1,73 @@
+.elenco__header {
+  margin-bottom: var(--space-4);
+}
+
+.elenco__header h1 {
+  font-size: 1.8rem;
+}
+
+.elenco__subtitulo {
+  color: var(--gold);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  margin: var(--space-1) 0 0;
+}
+
+.elenco__filtros {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.elenco__chips {
+  display: flex;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.elenco__chip {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  color: var(--ink-muted);
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  transition: all 0.15s ease;
+}
+
+.elenco__chip:hover {
+  color: var(--ink);
+}
+
+.elenco__chip--ativo {
+  background-color: var(--gold);
+  color: var(--bg-base);
+  border-color: var(--gold);
+  font-weight: 600;
+}
+
+.elenco__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-3);
+}
+
+.elenco__vazio {
+  color: var(--ink-muted);
+  text-align: center;
+  padding: var(--space-5) 0;
+}
+
+@media (max-width: 900px) {
+  .elenco__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .elenco__grid {
+    grid-template-columns: 1fr;
+  }
+}
